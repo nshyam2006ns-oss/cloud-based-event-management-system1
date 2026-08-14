@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EventSphere - Next-generation cloud-powered event discovery and management platform. Discover, register, and experience top tech summits, workshops, and cultural events.">
+    <title>EventSphere | Cloud-Based Event Management Platform</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="container">
+            <span><i class="fa-solid fa-bolt"></i> <strong>Cloud Sync Active:</strong> Real-time ticket updates & instant registration confirmation across all nodes.</span>
+            <a href="#cloud-architecture" class="announcement-link">Explore Architecture <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-cloud"></i>
+                    <i class="fa-solid fa-sparkles logo-sparkle"></i>
+                </div>
+                <span class="brand-name">Event<span class="gradient-text">Sphere</span></span>
+                <span class="cloud-badge"><i class="fa-solid fa-cloud-bolt"></i> Cloud Native</span>
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="#events" class="nav-link"><i class="fa-solid fa-calendar-days"></i> Events</a></li>
+                    <li><a href="#about" class="nav-link"><i class="fa-solid fa-circle-info"></i> About</a></li>
+                    <li><a href="#cloud-architecture" class="nav-link"><i class="fa-solid fa-network-wired"></i> Cloud Architecture</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn btn-outline" id="loginNavBtn"><i class="fa-solid fa-right-to-bracket"></i> Login</button>
+                    <button class="btn btn-primary" id="registerNavBtn"><i class="fa-solid fa-user-plus"></i> Register</button>
+                </div>
+            </div>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-grid-pattern"></div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge hero-badge">
+                    <i class="fa-solid fa-cloud"></i> Powered by Cloud Computing Infrastructure
+                </div>
+                <h1 class="hero-title">
+                    Discover. Register. <span class="gradient-text">Experience.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Your cloud-powered platform for discovering and managing amazing events with real-time ticket availability, zero latency, and seamless registrations.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#events" class="btn btn-primary btn-lg glow-effect">
+                        <i class="fa-solid fa-compass"></i> Explore Events
+                    </a>
+                    <button class="btn btn-glass btn-lg" id="createEventHeroBtn">
+                        <i class="fa-solid fa-circle-plus"></i> Create Your Event
+                    </button>
+                </div>
+
+                <div class="hero-features-strip">
+                    <div class="strip-item">
+                        <i class="fa-solid fa-circle-check"></i> 100% Real-Time Sync
+                    </div>
+                    <div class="strip-item">
+                        <i class="fa-solid fa-shield-halved"></i> Cloud Encrypted
+                    </div>
+                    <div class="strip-item">
+                        <i class="fa-solid fa-infinity"></i> Unlimited Scalability
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="dashboard-mockup glass-card">
+                    <div class="mockup-header">
+                        <div class="window-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <div class="mockup-title"><i class="fa-solid fa-server"></i> live.eventsphere.cloud</div>
+                        <span class="status-pill"><span class="pulse-dot"></span> LIVE</span>
+                    </div>
+
+                    <div class="mockup-body">
+                        <div class="mockup-hero-card">
+                            <div class="mockup-badge">FEATURED SUMMIT</div>
+                            <h4>Tech Innovation Summit 2026</h4>
+                            <p><i class="fa-solid fa-location-dot"></i> Silicon Cloud Hub & Online</p>
+                            <div class="mockup-progress">
+                                <div class="progress-bar-fill" style="width: 82%;"></div>
+                            </div>
+                            <div class="mockup-progress-meta">
+                                <span>Seats Sold: 205/250</span>
+                                <span class="highlight-text">45 Seats Left</span>
+                            </div>
+                        </div>
+
+                        <div class="mockup-stats-row">
+                            <div class="mini-stat-card">
+                                <span class="mini-label">Active Node</span>
+                                <span class="mini-val">us-east-1</span>
+                            </div>
+                            <div class="mini-stat-card">
+                                <span class="mini-label">Latency</span>
+                                <span class="mini-val success-val">12 ms</span>
+                            </div>
+                            <div class="mini-stat-card">
+                                <span class="mini-label">Uptime</span>
+                                <span class="mini-val">99.99%</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badges -->
+                        <div class="floating-tag tag-1">
+                            <i class="fa-solid fa-ticket text-primary"></i> Just Registered: Alex M.
+                        </div>
+                        <div class="floating-tag tag-2">
+                            <i class="fa-solid fa-cloud-arrow-up text-accent"></i> DB Synced across 4 Regions
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number" data-target="150">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <span class="stat-label">Total Events</span>
+                </div>
+
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number" data-target="5000">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <span class="stat-label">Active Users</span>
+                </div>
+
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-ticket"></i>
+                    </div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number" data-target="12000">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <span class="stat-label">Registrations</span>
+                </div>
+
+                <div class="stat-card glass-card">
+                    <div class="stat-icon-wrapper">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+                    <div class="stat-number-wrap">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-plus">+</span>
+                    </div>
+                    <span class="stat-label">Verified Organizers</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Events Section -->
+    <section class="events-section" id="events">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="badge"><i class="fa-solid fa-fire"></i> Live Catalog</div>
+                <h2 class="section-title">Discover Featured <span class="gradient-text">Events</span></h2>
+                <p class="section-subtitle">Explore upcoming tech conferences, developer bootcamps, AI workshops, and cultural fests powered by EventSphere Cloud.</p>
+            </div>
+
+            <!-- Search and Filter Bar -->
+            <div class="filter-wrapper glass-card">
+                <div class="filter-grid">
+                    <!-- Search Input -->
+                    <div class="filter-group search-group">
+                        <label for="searchInput"><i class="fa-solid fa-magnifying-glass"></i> Search</label>
+                        <input type="text" id="searchInput" placeholder="Search event title, venue, or keyword...">
+                    </div>
+
+                    <!-- Category Selector -->
+                    <div class="filter-group">
+                        <label for="categoryFilter"><i class="fa-solid fa-layer-group"></i> Category</label>
+                        <select id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="Tech">Tech & Innovation</option>
+                            <option value="AI & ML">AI & Machine Learning</option>
+                            <option value="Business">Startup & Business</option>
+                            <option value="Web Dev">Web Development</option>
+                            <option value="Cloud">Cloud Computing</option>
+                            <option value="Culture">Cultural Fest</option>
+                        </select>
+                    </div>
+
+                    <!-- Date Filter -->
+                    <div class="filter-group">
+                        <label for="dateFilter"><i class="fa-solid fa-calendar-day"></i> Filter Date</label>
+                        <input type="date" id="dateFilter">
+                    </div>
+
+                    <!-- Filter Actions -->
+                    <div class="filter-actions">
+                        <button class="btn btn-secondary" id="resetFiltersBtn">
+                            <i class="fa-solid fa-arrows-rotate"></i> Reset
+                        </button>
+                    </div>
+                </div>
+
+                <div class="filter-results-bar">
+                    <span id="resultsCount">Showing 6 events</span>
+                    <div class="active-filter-tags" id="activeFilterTags"></div>
+                </div>
+            </div>
+
+            <!-- Events Grid -->
+            <div class="events-grid" id="eventsGrid">
+                <!-- Event cards populated dynamically via script.js -->
+            </div>
+
+            <!-- Empty State Container -->
+            <div class="no-events-state hidden" id="noEventsState">
+                <i class="fa-solid fa-calendar-xmark"></i>
+                <h3>No Events Found</h3>
+                <p>We couldn't find any events matching your current search or filter criteria.</p>
+                <button class="btn btn-primary" id="clearSearchBtn">Clear Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <div class="badge"><i class="fa-solid fa-circle-nodes"></i> Cloud Event Management</div>
+                    <h2 class="section-title">Next-Gen Event Operations in the <span class="gradient-text">Cloud</span></h2>
+                    <p class="about-description">
+                        <strong>EventSphere</strong> is a cloud-based event management platform that helps users discover, register, and manage events from anywhere in the world. Built on elastic cloud infrastructure, it guarantees high performance, centralized data synchronization, and effortless scalability.
+                    </p>
+
+                    <div class="about-features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+                            <div class="feature-info">
+                                <h4>Easy Event Management</h4>
+                                <p>Intuitive tools for organizers to manage ticketing, seat allocations, and attendee rosters effortlessly.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-database"></i></div>
+                            <div class="feature-info">
+                                <h4>Centralized Data Synchronization</h4>
+                                <p>Single source of truth for registrations, preventing overbooking and ensuring zero ticket discrepancies.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-globe"></i></div>
+                            <div class="feature-info">
+                                <h4>Remote Accessibility</h4>
+                                <p>Access event dashboards and tickets 24/7 from any device, anywhere across the globe.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+                            <div class="feature-info">
+                                <h4>Instant Elastic Scalability</h4>
+                                <p>Handles high-volume registration surges seamlessly without slowdowns or server crashes.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+                            <div class="feature-info">
+                                <h4>Secure Access Control</h4>
+                                <p>Enterprise-grade encryption and secure QR code ticketing protect user data and event integrity.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual">
+                    <div class="glass-card visual-card">
+                        <div class="visual-header">
+                            <i class="fa-solid fa-cloud-arrow-up"></i> Cloud Engine Performance
+                        </div>
+                        <div class="cloud-metrics-box">
+                            <div class="metric-row">
+                                <span>Global Content Delivery (CDN)</span>
+                                <span class="metric-val text-success">Optimized</span>
+                            </div>
+                            <div class="metric-bar"><div class="bar-fill" style="width: 95%;"></div></div>
+
+                            <div class="metric-row">
+                                <span>Database Replication Sync</span>
+                                <span class="metric-val text-success">Real-time</span>
+                            </div>
+                            <div class="metric-bar"><div class="bar-fill" style="width: 99%;"></div></div>
+
+                            <div class="metric-row">
+                                <span>Ticket Issuance Throughput</span>
+                                <span class="metric-val text-accent">5,000 req/sec</span>
+                            </div>
+                            <div class="metric-bar"><div class="bar-fill" style="width: 88%;"></div></div>
+                        </div>
+
+                        <div class="cloud-quote-box">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p>"EventSphere transformed how our college hosts national technical summits. The real-time cloud seat updates eliminated duplicate bookings completely."</p>
+                            <span class="quote-author">— Dr. Aris Thorne, Tech Convenor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cloud Architecture Section -->
+    <section class="cloud-arch-section" id="cloud-architecture">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="badge"><i class="fa-solid fa-sitemap"></i> System Infrastructure</div>
+                <h2 class="section-title">Cloud Architecture & <span class="gradient-text">Data Pipeline</span></h2>
+                <p class="section-subtitle">Visualizing the cloud computing workflow that powers EventSphere's real-time event discovery and ticketing engine.</p>
+            </div>
+
+            <!-- Visual Flow Diagram -->
+            <div class="diagram-wrapper glass-card">
+                <div class="diagram-title">
+                    <i class="fa-solid fa-diagram-project"></i> EventSphere Cloud Computing Flow Diagram
+                </div>
+
+                <div class="architecture-flow">
+                    <!-- Step 1: User -->
+                    <div class="arch-node" data-node="user">
+                        <div class="node-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <div class="node-title">User / Client</div>
+                        <div class="node-desc">Mobile & Desktop Web Browsers</div>
+                        <div class="node-badge">HTTP/2 Request</div>
+                    </div>
+
+                    <div class="flow-arrow">
+                        <i class="fa-solid fa-angles-right"></i>
+                        <span class="arrow-label">SSL Encrypted</span>
+                    </div>
+
+                    <!-- Step 2: Internet -->
+                    <div class="arch-node" data-node="internet">
+                        <div class="node-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div class="node-title">Internet & CDN</div>
+                        <div class="node-desc">Edge Cache & Load Balancing</div>
+                        <div class="node-badge">Global Routing</div>
+                    </div>
+
+                    <div class="flow-arrow">
+                        <i class="fa-solid fa-angles-right"></i>
+                        <span class="arrow-label">Low Latency</span>
+                    </div>
+
+                    <!-- Step 3: Cloud App -->
+                    <div class="arch-node highlight-node" data-node="cloud-app">
+                        <div class="node-icon"><i class="fa-solid fa-cloud-bolt"></i></div>
+                        <div class="node-title">Cloud Application</div>
+                        <div class="node-desc">EventSphere Web Gateway</div>
+                        <div class="node-badge">Elastic Scaling</div>
+                    </div>
+
+                    <div class="flow-arrow">
+                        <i class="fa-solid fa-angles-right"></i>
+                        <span class="arrow-label">Microservices</span>
+                    </div>
+
+                    <!-- Step 4: Event System -->
+                    <div class="arch-node" data-node="event-system">
+                        <div class="node-icon"><i class="fa-solid fa-gears"></i></div>
+                        <div class="node-title">Event Management System</div>
+                        <div class="node-desc">Seat Manager & Ticket Engine</div>
+                        <div class="node-badge">State Sync</div>
+                    </div>
+
+                    <div class="flow-arrow">
+                        <i class="fa-solid fa-angles-right"></i>
+                        <span class="arrow-label">ACID Transactions</span>
+                    </div>
+
+                    <!-- Step 5: Cloud DB -->
+                    <div class="arch-node" data-node="cloud-db">
+                        <div class="node-icon"><i class="fa-solid fa-database"></i></div>
+                        <div class="node-title">Cloud Database</div>
+                        <div class="node-desc">Centralized Replicated Storage</div>
+                        <div class="node-badge">Multi-Region</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Architecture Cards Explanation -->
+            <div class="arch-cards-grid">
+                <div class="arch-card glass-card">
+                    <div class="arch-card-icon"><i class="fa-solid fa-box-archive"></i></div>
+                    <h3>Cloud Storage</h3>
+                    <p>Stores high-resolution event banners, speaker assets, digital tickets, and user profile data in scalable object storage buckets with high availability.</p>
+                </div>
+
+                <div class="arch-card glass-card">
+                    <div class="arch-card-icon"><i class="fa-solid fa-arrow-up-right-dots"></i></div>
+                    <h3>Elastic Scalability</h3>
+                    <p>Dynamically provisions server instances during high-demand flash registrations, guaranteeing uninterrupted ticketing even under multi-thousand concurrent hits.</p>
+                </div>
+
+                <div class="arch-card glass-card">
+                    <div class="arch-card-icon"><i class="fa-solid fa-tower-broadcast"></i></div>
+                    <h3>99.99% Availability</h3>
+                    <p>Distributed deployment across redundant multi-cloud zones ensures that the platform remains online continuously without single points of failure.</p>
+                </div>
+
+                <div class="arch-card glass-card">
+                    <div class="arch-card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Centralized Data</h3>
+                    <p>All seat inventories, user bookings, and schedule changes synchronize instantaneously in a centralized cloud database accessible to organizers and attendees.</p>
+                </div>
+
+                <div class="arch-card glass-card">
+                    <div class="arch-card-icon"><i class="fa-solid fa-shield-virus"></i></div>
+                    <h3>Secure Remote Access</h3>
+                    <p>Role-based cloud access control endpoints allow attendees to check in, view seats, and retrieve passes securely from any connected device worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-wrapper glass-card">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="badge"><i class="fa-solid fa-headset"></i> Support & Enquiries</div>
+                        <h2 class="section-title">Let's Connect with <span class="gradient-text">EventSphere</span></h2>
+                        <p>Have questions about managing your college fest, tech summit, or workshop on our cloud platform? Send us a message!</p>
+
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <h5>Cloud Campus Head Office</h5>
+                                    <p>Tech Hub Park, Suite 402, Silicon Valley, CA</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <h5>Email Enquiries</h5>
+                                    <p>support@eventsphere.cloud</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <h5>Cloud Support Line</h5>
+                                    <p>+1 (800) 555-SPHERE (7743)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Operational Status Widget -->
+                        <div class="status-widget">
+                            <div class="status-indicator">
+                                <span class="pulse-dot green-pulse"></span>
+                                <strong>System Status:</strong> All Cloud Systems Operational
+                            </div>
+                            <div class="status-meta">
+                                <span>API Latency: 14ms</span> | <span>DB Status: Synced</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <h3>Send Us a Message</h3>
+                            
+                            <div class="form-group">
+                                <label for="contactName">Full Name *</label>
+                                <input type="text" id="contactName" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" placeholder="name@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject">Subject</label>
+                                <input type="text" id="contactSubject" placeholder="e.g. Hosting College Fest / Support">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">Message *</label>
+                                <textarea id="contactMessage" rows="4" placeholder="How can we assist you?" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="brand-logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-cloud"></i>
+                        </div>
+                        <span class="brand-name">Event<span class="gradient-text">Sphere</span></span>
+                    </a>
+                    <p class="footer-tagline">
+                        Next-generation cloud-based event management system providing real-time ticket registrations, automated seat synchronization, and enterprise cloud architecture.
+                    </p>
+                </div>
+
+                <div class="footer-links-group">
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#events">Featured Events</a></li>
+                            <li><a href="#about">About Platform</a></li>
+                            <li><a href="#cloud-architecture">Cloud Architecture</a></li>
+                            <li><a href="#contact">Support Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Event Categories</h4>
+                        <ul>
+                            <li><a href="#events" data-category="Tech">Tech Summits</a></li>
+                            <li><a href="#events" data-category="AI & ML">AI & ML Workshops</a></li>
+                            <li><a href="#events" data-category="Web Dev">Web Development</a></li>
+                            <li><a href="#events" data-category="Cloud">Cloud Bootcamps</a></li>
+                            <li><a href="#events" data-category="Culture">Cultural Fests</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Connect & Cloud</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                        </div>
+                        <div class="cloud-footer-badge">
+                            <i class="fa-solid fa-shield-halved"></i> 256-Bit SSL Encrypted
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 EventSphere Cloud Event Management System. All rights reserved. | Designed for Cloud Computing Mini-Project.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#">Terms of Service</a>
+                    <span>•</span>
+                    <a href="#">Cloud SLA</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL 1: Event Details Modal -->
+    <div class="modal-overlay" id="eventDetailsModal">
+        <div class="modal-card glass-card">
+            <button class="modal-close" id="closeDetailsModal" aria-label="Close modal">&times;</button>
+            <div class="modal-body" id="eventDetailsContent">
+                <!-- Dynamically populated via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Registration Modal -->
+    <div class="modal-overlay" id="registrationModal">
+        <div class="modal-card glass-card modal-medium">
+            <button class="modal-close" id="closeRegistrationModal" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-ticket text-primary"></i> Event Registration</h3>
+                <p>Reserve your seat instantly via our real-time cloud ticketing pipeline.</p>
+            </div>
+
+            <form id="registrationForm" class="modal-form">
+                <div class="form-event-summary" id="regEventSummary">
+                    <!-- Populated dynamically -->
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="regName">Full Name *</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="regName" placeholder="John Doe" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regEmail">Email Address *</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" id="regEmail" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="regPhone">Phone Number *</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="regPhone" placeholder="+1 (555) 019-2834" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="regEventSelect">Select Event *</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <select id="regEventSelect" required>
+                                <!-- Populated dynamically -->
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="regTickets">Number of Tickets *</label>
+                        <div class="input-with-icon">
+                            <i class="fa-solid fa-ticket-simple"></i>
+                            <select id="regTickets" required>
+                                <option value="1">1 Ticket</option>
+                                <option value="2">2 Tickets</option>
+                                <option value="3">3 Tickets</option>
+                                <option value="4">4 Tickets</option>
+                                <option value="5">5 Tickets</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Total Price Calculation</label>
+                        <div class="total-price-box" id="regTotalPrice">
+                            $0.00
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-notice">
+                    <i class="fa-solid fa-circle-info"></i> Your registration will update the cloud database seat availability automatically.
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-lg">
+                    <i class="fa-solid fa-check-circle"></i> Confirm Registration
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 3: Success Confirmation Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal-card glass-card modal-small text-center">
+            <div class="success-icon-wrap">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Registration Successful!</h2>
+            <p>Your ticket has been issued and stored in the EventSphere Cloud database.</p>
+
+            <div class="ticket-stub glass-card" id="ticketStubDetails">
+                <!-- Dynamically populated ticket details -->
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="closeSuccessBtn">
+                    <i class="fa-solid fa-check"></i> Done
+                </button>
+                <button class="btn btn-outline" id="printTicketBtn">
+                    <i class="fa-solid fa-print"></i> Print Ticket
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
